@@ -1,0 +1,7 @@
+services:
+  junkyard.commands:
+    class: Drupal\junkyard\Commands\JunkyardCommands
+    arguments:
+      - '@junkyard.generator'
+    tags:
+      - { name: drush.command }

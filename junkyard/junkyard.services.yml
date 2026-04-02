@@ -1,0 +1,7 @@
+services:
+  junkyard.generator:
+    class: Drupal\junkyard\Service\JunkyardGenerator
+    arguments:
+      - '@entity_type.manager'
+      - '@entity_field.manager'
+      - '@logger.factory'

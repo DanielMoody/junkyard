@@ -1,0 +1,6 @@
+name: 'junk content'
+type: module
+description: 'junk content'
+core_version_requirement: ^9 || ^10 || ^11
+package: Custom
+configure: junkyard.settings
